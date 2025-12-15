@@ -1,0 +1,28 @@
+{
+  "name": "chatgpt-api-code-to-jesper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AntonPaalsson/CHATGPT-API-code-to-jesper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AntonPaalsson/CHATGPT-API-code-to-jesper/issues"
+  },
+  "homepage": "https://github.com/AntonPaalsson/CHATGPT-API-code-to-jesper#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.20.2"
+  }
+}
+

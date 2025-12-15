@@ -1,0 +1,5633 @@
+{
+  "spaces": [
+    {
+      "id": "sp.29",
+      "name": "FS0990",
+      "type": "building",
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.1",
+      "name": "HUS A",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.10"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.2",
+      "name": "HUS B",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.11",
+        "a.12",
+        "a.57",
+        "a.64"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.3",
+      "name": "HUS C",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.13"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.4",
+      "name": "HUS D",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.14",
+        "a.15"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.5",
+      "name": "HUS E",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.19"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.6",
+      "name": "HUS F",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "contains_asset_ids": [
+        "a.16",
+        "a.17"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.7",
+      "name": "HUS G",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.8",
+      "name": "HUS H",
+      "type": "building",
+      "parent_space_id": "sp.29",
+      "props": {},
+      "ontology": {
+        "brick": "Building",
+        "rec": "Building",
+        "haystack": "site"
+      }
+    },
+    {
+      "id": "sp.10",
+      "name": "RUM A411",
+      "type": "room",
+      "parent_space_id": "sp.1",
+      "contains_asset_ids": [
+        "a.38",
+        "a.39",
+        "a.40",
+        "a.41",
+        "a.73"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.11",
+      "name": "RUM A910",
+      "type": "room",
+      "parent_space_id": "sp.1",
+      "contains_asset_ids": [
+        "a.22",
+        "a.23"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.12",
+      "name": "RUM A926",
+      "type": "room",
+      "parent_space_id": "sp.1",
+      "contains_asset_ids": [
+        "a.42",
+        "a.74"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.13",
+      "name": "Rum A928",
+      "type": "room",
+      "parent_space_id": "sp.1",
+      "contains_asset_ids": [
+        "a.43",
+        "a.75"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.14",
+      "name": "Rum B300",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "contains_asset_ids": [
+        "a.27",
+        "a.28"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.30",
+      "name": "Rum B802",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.15",
+      "name": "Rum B900",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "contains_asset_ids": [
+        "a.24"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.16",
+      "name": "Rum B913",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "contains_asset_ids": [
+        "a.45",
+        "a.77"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.17",
+      "name": "Rum B921",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "contains_asset_ids": [
+        "a.25",
+        "a.26",
+        "a.44",
+        "a.78",
+        "a.84",
+        "a.85"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.18",
+      "name": "Rum C310",
+      "type": "room",
+      "parent_space_id": "sp.3",
+      "contains_asset_ids": [
+        "a.46",
+        "a.47",
+        "a.48",
+        "a.76"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.19",
+      "name": "Rum D120",
+      "type": "room",
+      "parent_space_id": "sp.4",
+      "contains_asset_ids": [
+        "a.33"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.20",
+      "name": "Rum D405",
+      "type": "room",
+      "parent_space_id": "sp.4",
+      "contains_asset_ids": [
+        "a.29",
+        "a.30",
+        "a.34",
+        "a.52",
+        "a.54",
+        "a.79"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.21",
+      "name": "Rum D909",
+      "type": "room",
+      "parent_space_id": "sp.4",
+      "contains_asset_ids": [
+        "a.32"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.22",
+      "name": "Rum D910",
+      "type": "room",
+      "parent_space_id": "sp.4",
+      "contains_asset_ids": [
+        "a.31"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.23",
+      "name": "Rum D916",
+      "type": "room",
+      "parent_space_id": "sp.4",
+      "contains_asset_ids": [
+        "a.49",
+        "a.50",
+        "a.51",
+        "a.80"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.26",
+      "name": "Rum F106",
+      "type": "room",
+      "parent_space_id": "sp.6",
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.24",
+      "name": "Rum F114",
+      "type": "room",
+      "parent_space_id": "sp.6",
+      "contains_asset_ids": [
+        "a.36",
+        "a.55",
+        "a.81"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.28",
+      "name": "RUM F115",
+      "type": "room",
+      "parent_space_id": "sp.6",
+      "contains_asset_ids": [
+        "a.35"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.25",
+      "name": "Rum F140B",
+      "type": "room",
+      "parent_space_id": "sp.6",
+      "contains_asset_ids": [
+        "a.56",
+        "a.82"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.27",
+      "name": "Rum G103-129",
+      "type": "room",
+      "parent_space_id": "sp.7",
+      "contains_asset_ids": [
+        "a.72",
+        "a.83"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    },
+    {
+      "id": "sp.9",
+      "name": "UC",
+      "type": "room",
+      "parent_space_id": "sp.2",
+      "contains_asset_ids": [
+        "a.65",
+        "a.66",
+        "a.67",
+        "a.68",
+        "a.69",
+        "a.70",
+        "a.71",
+        "a.86",
+        "a.87",
+        "a.88",
+        "a.89",
+        "a.90",
+        "a.91"
+      ],
+      "props": {},
+      "ontology": {
+        "brick": "Room",
+        "rec": "Room",
+        "haystack": "room"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "a.10",
+      "name": "AS-A411",
+      "type": "elec.panel",
+      "parent_space_id": "sp.1",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.43"
+      ]
+    },
+    {
+      "id": "a.73",
+      "name": "AS-A411_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.10",
+      "fed_by_asset_ids": "a.10",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.85"
+      ]
+    },
+    {
+      "id": "a.74",
+      "name": "AS-A926_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.12",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.86"
+      ]
+    },
+    {
+      "id": "a.75",
+      "name": "AS-A928_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.13",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.87"
+      ]
+    },
+    {
+      "id": "a.11",
+      "name": "AS-B913",
+      "type": "elec.panel",
+      "parent_space_id": "sp.2",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.51"
+      ]
+    },
+    {
+      "id": "a.77",
+      "name": "AS-B913_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.16",
+      "fed_by_asset_ids": "a.11",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.89"
+      ]
+    },
+    {
+      "id": "a.12",
+      "name": "AS-B921",
+      "type": "elec.panel",
+      "parent_space_id": "sp.2",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.56"
+      ]
+    },
+    {
+      "id": "a.78",
+      "name": "AS-B921_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.17",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.90"
+      ]
+    },
+    {
+      "id": "a.13",
+      "name": "AS-C310",
+      "type": "elec.panel",
+      "parent_space_id": "sp.3",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.30"
+      ]
+    },
+    {
+      "id": "a.76",
+      "name": "AS-C310_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.18",
+      "fed_by_asset_ids": "a.13",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.88"
+      ]
+    },
+    {
+      "id": "a.14",
+      "name": "AS-D405",
+      "type": "elec.panel",
+      "parent_space_id": "sp.4",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.70"
+      ]
+    },
+    {
+      "id": "a.79",
+      "name": "AS-D405_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.20",
+      "fed_by_asset_ids": "a.14",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.91"
+      ]
+    },
+    {
+      "id": "a.15",
+      "name": "AS-D916",
+      "type": "elec.panel",
+      "parent_space_id": "sp.4",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.71"
+      ]
+    },
+    {
+      "id": "a.80",
+      "name": "AS-D916_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.23",
+      "fed_by_asset_ids": "a.15",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.92"
+      ]
+    },
+    {
+      "id": "a.19",
+      "name": "AS-Exxx",
+      "type": "generic",
+      "parent_space_id": "sp.5",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.13"
+      ]
+    },
+    {
+      "id": "a.16",
+      "name": "AS-F114",
+      "type": "elec.panel",
+      "parent_space_id": "sp.6",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.34"
+      ]
+    },
+    {
+      "id": "a.81",
+      "name": "AS-F114_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.24",
+      "fed_by_asset_ids": "a.16",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.93"
+      ]
+    },
+    {
+      "id": "a.17",
+      "name": "AS-F140B",
+      "type": "elec.panel",
+      "parent_space_id": "sp.6",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-ConEP",
+        "brick": "Electrical_Panel",
+        "rec": "Electrical_Panel",
+        "haystack": "equip,elec,panel"
+      },
+      "source_ids": [
+        "s.37"
+      ]
+    },
+    {
+      "id": "a.82",
+      "name": "AS-F140B_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.25",
+      "fed_by_asset_ids": "a.17",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.94"
+      ]
+    },
+    {
+      "id": "a.83",
+      "name": "ELC1_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.27",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.95"
+      ]
+    },
+    {
+      "id": "a.72",
+      "name": "ELV RAD/AS-G119",
+      "type": "mech.iaq",
+      "parent_space_id": "sp.27",
+      "parent_zone_id": "z.2",
+      "props": {},
+      "ontology": {
+        "vbis": "BMC-AQT",
+        "brick": "Air_Quality_Sensor",
+        "rec": "Air_Quality_Sensor",
+        "haystack": "equip,airQuality"
+      },
+      "source_ids": [
+        "s.17"
+      ]
+    },
+    {
+      "id": "a.22",
+      "name": "FA23",
+      "type": "mech.fan",
+      "parent_space_id": "sp.11",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.68"
+      ]
+    },
+    {
+      "id": "a.23",
+      "name": "FA23",
+      "type": "mech.fan",
+      "parent_space_id": "sp.11",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.73"
+      ]
+    },
+    {
+      "id": "a.24",
+      "name": "FA24",
+      "type": "mech.fan",
+      "parent_space_id": "sp.15",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.47"
+      ]
+    },
+    {
+      "id": "a.25",
+      "name": "FA25",
+      "type": "mech.fan",
+      "parent_space_id": "sp.17",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.46"
+      ]
+    },
+    {
+      "id": "a.26",
+      "name": "FA25/2",
+      "type": "mech.fan",
+      "parent_space_id": "sp.17",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.59"
+      ]
+    },
+    {
+      "id": "a.27",
+      "name": "FA26",
+      "type": "mech.fan",
+      "parent_space_id": "sp.14",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.49"
+      ]
+    },
+    {
+      "id": "a.28",
+      "name": "FA27",
+      "type": "mech.fan",
+      "parent_space_id": "sp.14",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.50"
+      ]
+    },
+    {
+      "id": "a.29",
+      "name": "FA41",
+      "type": "mech.fan",
+      "parent_space_id": "sp.20",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.65"
+      ]
+    },
+    {
+      "id": "a.30",
+      "name": "FA42",
+      "type": "mech.fan",
+      "parent_space_id": "sp.20",
+      "fed_by_asset_ids": "a.51",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.67"
+      ]
+    },
+    {
+      "id": "a.31",
+      "name": "FA43",
+      "type": "mech.fan",
+      "parent_space_id": "sp.22",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.77"
+      ]
+    },
+    {
+      "id": "a.32",
+      "name": "FA44",
+      "type": "mech.fan",
+      "parent_space_id": "sp.21",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.76"
+      ]
+    },
+    {
+      "id": "a.33",
+      "name": "FA46",
+      "type": "mech.fan",
+      "parent_space_id": "sp.19",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.75"
+      ]
+    },
+    {
+      "id": "a.34",
+      "name": "FA47",
+      "type": "mech.fan",
+      "parent_space_id": "sp.20",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.66"
+      ]
+    },
+    {
+      "id": "a.84",
+      "name": "FASTIGHET_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.17",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.96"
+      ]
+    },
+    {
+      "id": "a.35",
+      "name": "FF2",
+      "type": "mech.fan",
+      "parent_space_id": "sp.28",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.33"
+      ]
+    },
+    {
+      "id": "a.36",
+      "name": "FF3",
+      "type": "mech.fan",
+      "parent_space_id": "sp.24",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Fa",
+        "brick": "Fan",
+        "rec": "Fan",
+        "haystack": "equip,fan"
+      },
+      "source_ids": [
+        "s.35"
+      ]
+    },
+    {
+      "id": "a.85",
+      "name": "KÖK_ME41",
+      "type": "elec.meter",
+      "parent_space_id": "sp.17",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.97"
+      ]
+    },
+    {
+      "id": "a.65",
+      "name": "KV01",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.55"
+      ]
+    },
+    {
+      "id": "a.91",
+      "name": "KV01_MF41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.103"
+      ]
+    },
+    {
+      "id": "a.38",
+      "name": "LB11",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.10",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.38"
+      ]
+    },
+    {
+      "id": "a.39",
+      "name": "LB12",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.10",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.39"
+      ]
+    },
+    {
+      "id": "a.40",
+      "name": "LB13",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.10",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.41"
+      ]
+    },
+    {
+      "id": "a.41",
+      "name": "LB14",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.10",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.42"
+      ]
+    },
+    {
+      "id": "a.42",
+      "name": "LB15",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.12",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.20"
+      ]
+    },
+    {
+      "id": "a.43",
+      "name": "LB16",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.13",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.21"
+      ]
+    },
+    {
+      "id": "a.44",
+      "name": "LB21",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.17",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.79"
+      ]
+    },
+    {
+      "id": "a.45",
+      "name": "LB22",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.16",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.52"
+      ]
+    },
+    {
+      "id": "a.46",
+      "name": "LB31",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.18",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.27"
+      ]
+    },
+    {
+      "id": "a.47",
+      "name": "LB32",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.18",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.28"
+      ]
+    },
+    {
+      "id": "a.48",
+      "name": "LB33",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.18",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.29"
+      ]
+    },
+    {
+      "id": "a.49",
+      "name": "LB41",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.23",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.72"
+      ]
+    },
+    {
+      "id": "a.50",
+      "name": "LB41 SPJÄLL",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.23",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.78"
+      ]
+    },
+    {
+      "id": "a.51",
+      "name": "LB42",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.23",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.63"
+      ]
+    },
+    {
+      "id": "a.52",
+      "name": "LB43",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.20",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.64"
+      ]
+    },
+    {
+      "id": "a.54",
+      "name": "LB44",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.20",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.62"
+      ]
+    },
+    {
+      "id": "a.55",
+      "name": "LB61",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.24",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.31"
+      ]
+    },
+    {
+      "id": "a.56",
+      "name": "LB62",
+      "type": "mech.ahu",
+      "parent_space_id": "sp.25",
+      "parent_zone_id": "z.1",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-AHU",
+        "brick": "AHU",
+        "rec": "AHU",
+        "haystack": "equip,ahu"
+      },
+      "source_ids": [
+        "s.36"
+      ]
+    },
+    {
+      "id": "a.64",
+      "name": "PG1",
+      "type": "mech.pump",
+      "parent_space_id": "sp.2",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Pu",
+        "brick": "Pump",
+        "rec": "Pump",
+        "haystack": "equip,pump"
+      },
+      "source_ids": [
+        "s.83"
+      ]
+    },
+    {
+      "id": "a.57",
+      "name": "PG2",
+      "type": "mech.pump",
+      "parent_space_id": "sp.2",
+      "props": {},
+      "ontology": {
+        "vbis": "ME-Pu",
+        "brick": "Pump",
+        "rec": "Pump",
+        "haystack": "equip,pump"
+      },
+      "source_ids": [
+        "s.74"
+      ]
+    },
+    {
+      "id": "a.66",
+      "name": "VP01",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.61"
+      ]
+    },
+    {
+      "id": "a.87",
+      "name": "VP01_MQ41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.98"
+      ]
+    },
+    {
+      "id": "a.67",
+      "name": "VS01",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.53"
+      ]
+    },
+    {
+      "id": "a.88",
+      "name": "VS01_MQ41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.99"
+      ]
+    },
+    {
+      "id": "a.68",
+      "name": "VS02",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.60"
+      ]
+    },
+    {
+      "id": "a.89",
+      "name": "VS02_MQ41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.100"
+      ]
+    },
+    {
+      "id": "a.69",
+      "name": "VS03",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.80"
+      ]
+    },
+    {
+      "id": "a.90",
+      "name": "VS03_MQ41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.101"
+      ]
+    },
+    {
+      "id": "a.71",
+      "name": "VS61",
+      "type": "generic",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "brick": "Equipment",
+        "rec": "Equipment",
+        "haystack": "equip"
+      },
+      "source_ids": [
+        "s.32"
+      ]
+    },
+    {
+      "id": "a.70",
+      "name": "VV01",
+      "type": "elec.meter",
+      "parent_space_id": "sp.9",
+      "props": {},
+      "ontology": {
+        "vbis": "EP-Me",
+        "brick": "Electrical_Meter",
+        "rec": "Electrical_Meter",
+        "haystack": "equip,elec,meter"
+      },
+      "source_ids": [
+        "s.54"
+      ]
+    },
+    {
+      "id": "a.86",
+      "name": "VV01_MF41",
+      "type": "mech.water_meter",
+      "parent_space_id": "sp.9",
+      "fed_by_asset_ids": "a.12",
+      "props": {},
+      "ontology": {
+        "vbis": "WDN-WM",
+        "brick": "Water_Meter",
+        "rec": "Water_Meter",
+        "haystack": "equip,water,meter"
+      },
+      "source_ids": [
+        "s.102"
+      ]
+    }
+  ],
+  "points": {
+    "asset_id": "a.43",
+    "asset_name": "LB16",
+    "source_ids": [
+      "s.21"
+    ],
+    "points": [
+      {
+        "id": "s.21.1",
+        "name": "ELM1_E",
+        "type": "generic",
+        "addr": "ai.0",
+        "kind": "num",
+        "desc": "Ackumulerad energi",
+        "unit": "kWh",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.2",
+        "name": "LB16-CFF1_kW",
+        "type": "generic",
+        "addr": "ai.1",
+        "kind": "num",
+        "desc": "Aktuell effekt",
+        "unit": "kW",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.3",
+        "name": "LB16-CTF1_kW",
+        "type": "generic",
+        "addr": "ai.2",
+        "kind": "num",
+        "desc": "Aktuell effekt",
+        "unit": "kW",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.4",
+        "name": "LB16-CFF1_RPM",
+        "type": "generic",
+        "addr": "ai.7",
+        "kind": "num",
+        "desc": "Aktuell frekvens",
+        "unit": "rpm",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.5",
+        "name": "LB16-CTF1_RPM",
+        "type": "generic",
+        "addr": "ai.8",
+        "kind": "num",
+        "desc": "Aktuell frekvens",
+        "unit": "rpm",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.6",
+        "name": "LB16-CFF1_V",
+        "type": "generic",
+        "addr": "ai.13",
+        "kind": "num",
+        "desc": "Aktuell spänning",
+        "unit": "V",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.7",
+        "name": "LB16-CTF1_V",
+        "type": "generic",
+        "addr": "ai.14",
+        "kind": "num",
+        "desc": "Aktuell spänning",
+        "unit": "V",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.8",
+        "name": "LB16-CFF1_A",
+        "type": "generic",
+        "addr": "ai.19",
+        "kind": "num",
+        "desc": "Aktuell ström",
+        "unit": "A",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.9",
+        "name": "LB16-CTF1_A",
+        "type": "generic",
+        "addr": "ai.20",
+        "kind": "num",
+        "desc": "Aktuell ström",
+        "unit": "A",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.10",
+        "name": "LB16-SFP",
+        "type": "generic",
+        "addr": "ai.25",
+        "kind": "num",
+        "desc": "Aktuellt SFP-värde",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.11",
+        "name": "LB16-GT42",
+        "type": "generic",
+        "addr": "ai.28",
+        "kind": "num",
+        "desc": "Avluftstemperaturgivare",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.12",
+        "name": "LB16-GT11_BB",
+        "type": "generic",
+        "addr": "ai.31",
+        "kind": "num",
+        "desc": "Beräknat börvärde",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.13",
+        "name": "LB16-GF42",
+        "type": "generic",
+        "addr": "ai.34",
+        "kind": "num",
+        "desc": "Frånluftsflödesgivare",
+        "unit": "cfs",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.14",
+        "name": "LB16-GT31",
+        "type": "generic",
+        "addr": "ai.37",
+        "kind": "num",
+        "desc": "Frånluftstemperaturgivare",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.15",
+        "name": "LB16-GP12",
+        "type": "generic",
+        "addr": "ai.40",
+        "kind": "num",
+        "desc": "Frånluftstryckgivare",
+        "unit": "Pa",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.16",
+        "name": "LB16-GP11",
+        "type": "generic",
+        "addr": "ai.43",
+        "kind": "num",
+        "desc": "Frånluftstryckgivare",
+        "unit": "Pa",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.17",
+        "name": "LB16-GT81",
+        "type": "generic",
+        "addr": "ai.46",
+        "kind": "num",
+        "desc": "Frysskyddstemperaturgivare",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.18",
+        "name": "ELM1_P",
+        "type": "generic",
+        "addr": "ai.50",
+        "kind": "num",
+        "desc": "Momentant effektuttag",
+        "unit": "kW",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.19",
+        "name": "LB16-GT11",
+        "type": "generic",
+        "addr": "ai.51",
+        "kind": "num",
+        "desc": "Tillluftstemperaturgivare",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.20",
+        "name": "LB16-GF41",
+        "type": "generic",
+        "addr": "ai.54",
+        "kind": "num",
+        "desc": "Tilluftsflödesgivare",
+        "unit": "cfs",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.21",
+        "name": "LB16-GT41",
+        "type": "generic",
+        "addr": "ai.57",
+        "kind": "num",
+        "desc": "Uteuftstemperaturgivare",
+        "unit": "°C",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.22",
+        "name": "LB16-RVA_V",
+        "type": "generic",
+        "addr": "ai.49",
+        "kind": "num",
+        "desc": "Verkningsgrad återvinning",
+        "unit": "%",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.23",
+        "name": "LB16-CTF1_RPM_MIN",
+        "type": "generic",
+        "addr": "ai.71",
+        "kind": "num",
+        "unit": "rpm",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.24",
+        "name": "LB16-CTF1_RPM_MAX",
+        "type": "generic",
+        "addr": "ai.72",
+        "kind": "num",
+        "unit": "rpm",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.25",
+        "name": "LB16-CFF1_RPM_MIN",
+        "type": "generic",
+        "addr": "ai.73",
+        "kind": "num",
+        "unit": "rpm",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.26",
+        "name": "LB16-CFF1_RPM_MAX",
+        "type": "generic",
+        "addr": "ai.74",
+        "kind": "num",
+        "unit": "min",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.27",
+        "name": "LB16-SN11_TL",
+        "type": "generic",
+        "addr": "ai.75",
+        "kind": "num",
+        "desc": "Tid kvar till stopp, räknare timertid",
+        "unit": "min",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.28",
+        "name": "LB16-CFF1",
+        "type": "generic",
+        "addr": "ao.1",
+        "kind": "num",
+        "desc": "Styrsignal tilluftsfläkt",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.29",
+        "name": "LB16-CTF1",
+        "type": "generic",
+        "addr": "ao.2",
+        "kind": "num",
+        "desc": "Styrsignal tilluftsfläkt",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.30",
+        "name": "LB16-RVA",
+        "type": "generic",
+        "addr": "ao.7",
+        "kind": "num",
+        "desc": "Styrsignal värmepåtervinning",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.31",
+        "name": "LB16-SV31",
+        "type": "generic",
+        "addr": "ao.10",
+        "kind": "num",
+        "desc": "Styrsignal värmeventil",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.32",
+        "name": "LB16.GX72_S_LT",
+        "type": "generic",
+        "addr": "av.0",
+        "kind": "num",
+        "desc": "Larmfördröjning servicelarm",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.33",
+        "name": "LB16.GP12_BN",
+        "type": "generic",
+        "addr": "av.1",
+        "kind": "num",
+        "desc": "Börvärde frånluftstryck normalfart",
+        "unit": "Pa",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.34",
+        "name": "LB16.GP11_BN",
+        "type": "generic",
+        "addr": "av.2",
+        "kind": "num",
+        "desc": "Börvärde tilluftstryck normalfart",
+        "unit": "Pa",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.35",
+        "name": "LB16.GT11_X1",
+        "type": "generic",
+        "addr": "av.3",
+        "kind": "num",
+        "desc": "Brytpunkt X1",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.36",
+        "name": "LB16.GT11_X2",
+        "type": "generic",
+        "addr": "av.4",
+        "kind": "num",
+        "desc": "Brytpunkt X2",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.37",
+        "name": "LB16.GT11_X3",
+        "type": "generic",
+        "addr": "av.5",
+        "kind": "num",
+        "desc": "Brytpunkt X3",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.38",
+        "name": "LB16.GT11_X4",
+        "type": "generic",
+        "addr": "av.6",
+        "kind": "num",
+        "desc": "Brytpunkt X4",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.39",
+        "name": "LB16.GT11_X5",
+        "type": "generic",
+        "addr": "av.7",
+        "kind": "num",
+        "desc": "Brytpunkt X5",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.40",
+        "name": "LB16.GT11_Y1",
+        "type": "generic",
+        "addr": "av.8",
+        "kind": "num",
+        "desc": "Brytpunkt Y1",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.41",
+        "name": "LB16.GT11_Y2",
+        "type": "generic",
+        "addr": "av.9",
+        "kind": "num",
+        "desc": "Brytpunkt Y2",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.42",
+        "name": "LB16.GT11_Y3",
+        "type": "generic",
+        "addr": "av.10",
+        "kind": "num",
+        "desc": "Brytpunkt Y3",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.43",
+        "name": "LB16.GT11_Y4",
+        "type": "generic",
+        "addr": "av.11",
+        "kind": "num",
+        "desc": "Brytpunkt Y4",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.44",
+        "name": "LB16.GT11_Y5",
+        "type": "generic",
+        "addr": "av.12",
+        "kind": "num",
+        "desc": "Brytpunkt Y5",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.45",
+        "name": "LB16.GT11_LG",
+        "type": "generic",
+        "addr": "av.13",
+        "kind": "num",
+        "desc": "Gräns avvikande tilluftstemperatur",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.46",
+        "name": "LB16.FF1_GRI",
+        "type": "generic",
+        "addr": "av.14",
+        "kind": "num",
+        "desc": "Gräns driftindikering flöde frånluft",
+        "unit": "cfs",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.47",
+        "name": "LB16.TF1_GRI",
+        "type": "generic",
+        "addr": "av.15",
+        "kind": "num",
+        "desc": "Gräns driftindikering flöde tilluft",
+        "unit": "cfs",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.48",
+        "name": "LB16.GT11_LLG",
+        "type": "generic",
+        "addr": "av.16",
+        "kind": "num",
+        "desc": "Gräns lägtemperaturvakt vid drift",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.49",
+        "name": "LB16.GT31_NK",
+        "type": "generic",
+        "addr": "av.17",
+        "kind": "num",
+        "desc": "Gränsvärde start nattkyla",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.50",
+        "name": "LB16.GT31_NK_G",
+        "type": "generic",
+        "addr": "av.18",
+        "kind": "num",
+        "desc": "Gränsvärde stopp nattkyla",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.51",
+        "name": "LB16.GT11_B",
+        "type": "generic",
+        "addr": "av.19",
+        "kind": "num",
+        "desc": "Grundbörvärde tilluftstemperatur",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.52",
+        "name": "LB16.GP12_IT",
+        "type": "generic",
+        "addr": "av.20",
+        "kind": "num",
+        "desc": "I-tid  reglering frånluftstryck",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.53",
+        "name": "LB16.GP11_IT",
+        "type": "generic",
+        "addr": "av.21",
+        "kind": "num",
+        "desc": "I-tid  reglering tilluftstryck",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.54",
+        "name": "LB16.GT11_IT",
+        "type": "generic",
+        "addr": "av.22",
+        "kind": "num",
+        "desc": "I-Tid reglering tilluftstemperatur",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.55",
+        "name": "LB16.GT81_IT",
+        "type": "generic",
+        "addr": "av.23",
+        "kind": "num",
+        "desc": "I-Tid reglering frysskydd",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.56",
+        "name": "LB16.SV31_Y1",
+        "type": "generic",
+        "addr": "av.24",
+        "kind": "num",
+        "desc": "Kurva utetemperatur uppstart",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.57",
+        "name": "LB16.SV31_Y2",
+        "type": "generic",
+        "addr": "av.25",
+        "kind": "num",
+        "desc": "Kurva utetemperatur uppstart",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.58",
+        "name": "LB16.SV31_X1",
+        "type": "generic",
+        "addr": "av.26",
+        "kind": "num",
+        "desc": "Kurva utetemperatur uppstart",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.59",
+        "name": "LB16.SV31_X2",
+        "type": "generic",
+        "addr": "av.27",
+        "kind": "num",
+        "desc": "Kurva utetemperatur uppstart",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.60",
+        "name": "LB16.CFF1_SL_LT",
+        "type": "generic",
+        "addr": "av.28",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.61",
+        "name": "LB16.CTF1_SL_LT",
+        "type": "generic",
+        "addr": "av.29",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.62",
+        "name": "LB16.FF1_HM_LT",
+        "type": "generic",
+        "addr": "av.30",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.63",
+        "name": "LB16.GF41_GF_LT",
+        "type": "generic",
+        "addr": "av.31",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.64",
+        "name": "LB16.GF42_GF_LT",
+        "type": "generic",
+        "addr": "av.32",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.65",
+        "name": "LB16.GP11_GF_LT",
+        "type": "generic",
+        "addr": "av.33",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.66",
+        "name": "LB16.GP12_GF_LT",
+        "type": "generic",
+        "addr": "av.34",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.67",
+        "name": "LB16.GT11_GF_LT",
+        "type": "generic",
+        "addr": "av.35",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.68",
+        "name": "LB16.GT11_LTV_LT",
+        "type": "generic",
+        "addr": "av.36",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.69",
+        "name": "LB16.GT31_GF_LT",
+        "type": "generic",
+        "addr": "av.37",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.70",
+        "name": "LB16.GT41_GF_LT",
+        "type": "generic",
+        "addr": "av.38",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.71",
+        "name": "LB16.GT42_GF_LT",
+        "type": "generic",
+        "addr": "av.39",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.72",
+        "name": "LB16.P1_HM_LT",
+        "type": "generic",
+        "addr": "av.40",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.73",
+        "name": "LB16.RVA_SL_LT",
+        "type": "generic",
+        "addr": "av.41",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.74",
+        "name": "LB16.SO1_LT",
+        "type": "generic",
+        "addr": "av.42",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.75",
+        "name": "LB16.TF1_HM_LT",
+        "type": "generic",
+        "addr": "av.43",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.76",
+        "name": "PLC_FEL_LT",
+        "type": "generic",
+        "addr": "av.44",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.77",
+        "name": "LB16.GP11_TL_LT",
+        "type": "generic",
+        "addr": "av.45",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.78",
+        "name": "LB16.GP12_TL_LT",
+        "type": "generic",
+        "addr": "av.46",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.79",
+        "name": "LB16.GT11_TL_LT",
+        "type": "generic",
+        "addr": "av.47",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.80",
+        "name": "LB16.GX72_LT",
+        "type": "generic",
+        "addr": "av.48",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.81",
+        "name": "LB16.FF1_LT",
+        "type": "generic",
+        "addr": "av.49",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.82",
+        "name": "LB16.GT81_FSS_LT",
+        "type": "generic",
+        "addr": "av.50",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.83",
+        "name": "LB16.GT81_FSV_LT",
+        "type": "generic",
+        "addr": "av.51",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.84",
+        "name": "LB16.GX71_LT",
+        "type": "generic",
+        "addr": "av.52",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.85",
+        "name": "LB16.GX71_S_LT",
+        "type": "generic",
+        "addr": "av.53",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.86",
+        "name": "LB16.P1_LT",
+        "type": "generic",
+        "addr": "av.54",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.87",
+        "name": "LB16.TF1_LT",
+        "type": "generic",
+        "addr": "av.55",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.88",
+        "name": "LB16.RVA_LL_LT",
+        "type": "generic",
+        "addr": "av.56",
+        "kind": "num",
+        "desc": "Larmfördröjning läg verkningsgrad",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.89",
+        "name": "LB16.GP12_LG",
+        "type": "generic",
+        "addr": "av.57",
+        "kind": "num",
+        "desc": "Larmgräns avvikande frånluftstryck",
+        "unit": "Pa",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.90",
+        "name": "LB16.GP11_LG",
+        "type": "generic",
+        "addr": "av.58",
+        "kind": "num",
+        "desc": "Larmgräns avvikande tilluftstryck",
+        "unit": "Pa",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.91",
+        "name": "LB16.RVA_LG",
+        "type": "generic",
+        "addr": "av.59",
+        "kind": "num",
+        "desc": "Larmgräns låg verkningsgrad",
+        "unit": "%",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.92",
+        "name": "LB16.GT81_MIN_B",
+        "type": "generic",
+        "addr": "av.60",
+        "kind": "num",
+        "desc": "Min begränsning returtemp drift",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.93",
+        "name": "LB16.GT81_PB",
+        "type": "generic",
+        "addr": "av.61",
+        "kind": "num",
+        "desc": "P-band reglering frysskydd",
+        "unit": "pf",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.94",
+        "name": "LB16.GT11_PB",
+        "type": "generic",
+        "addr": "av.62",
+        "kind": "num",
+        "desc": "P-band reglering tilluftstemperatur",
+        "unit": "pf",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.95",
+        "name": "LB16.GP12_PB",
+        "type": "generic",
+        "addr": "av.63",
+        "kind": "num",
+        "desc": "P-band reglering frånluftstryck",
+        "unit": "pf",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.96",
+        "name": "LB16.GP11_PB",
+        "type": "generic",
+        "addr": "av.64",
+        "kind": "num",
+        "desc": "P-band reglering tilluftstryck",
+        "unit": "pf",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.97",
+        "name": "LB16.TF1_SFD",
+        "type": "generic",
+        "addr": "av.65",
+        "kind": "num",
+        "desc": "Uppstartsfördröjnings tilluftsfläkt",
+        "unit": "s",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.98",
+        "name": "LB16.P1_PS",
+        "type": "generic",
+        "addr": "av.66",
+        "kind": "num",
+        "desc": "Utetemperaturgräns pumpstart",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.99",
+        "name": "LB16.P1_STP",
+        "type": "generic",
+        "addr": "av.67",
+        "kind": "num",
+        "desc": "Utetemperaturgräns pumpstopp",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.100",
+        "name": "LB16.GT81_VH_B",
+        "type": "generic",
+        "addr": "av.68",
+        "kind": "num",
+        "desc": "Varmhållning batteri stopp",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.101",
+        "name": "LB16-GT81_LG",
+        "type": "generic",
+        "addr": "av.69",
+        "kind": "num",
+        "desc": "Larmgräns frysvaktslarm",
+        "unit": "°C",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.102",
+        "name": "LB16.SN11_T",
+        "type": "generic",
+        "addr": "av.70",
+        "kind": "num",
+        "desc": "Timertid vid förlängd drift",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.103",
+        "name": "LB16-ST21_LO_LT",
+        "type": "generic",
+        "addr": "av.71",
+        "kind": "num",
+        "desc": "Larmfördröjning späll öppnar ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.104",
+        "name": "LB16-ST21_LS_LT",
+        "type": "generic",
+        "addr": "av.72",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll stänger ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.105",
+        "name": "LB16-ST610_ST613_LO_LT",
+        "type": "generic",
+        "addr": "av.73",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll öppnar ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.106",
+        "name": "LB16-ST610_ST613_LS_LT",
+        "type": "generic",
+        "addr": "av.74",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll stänger ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.107",
+        "name": "LB16-ST690_ST691_LO_LT",
+        "type": "generic",
+        "addr": "av.75",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll öppnar ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.108",
+        "name": "LB16-ST690_ST691_LS_LT",
+        "type": "generic",
+        "addr": "av.76",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll stänger ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.109",
+        "name": "LB16-ST630_LO_LT",
+        "type": "generic",
+        "addr": "av.77",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll öppnar ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.110",
+        "name": "LB16-ST630_LS_LT",
+        "type": "generic",
+        "addr": "av.78",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll stänger ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.111",
+        "name": "LB16-GT81_GFS_LT",
+        "type": "generic",
+        "addr": "av.79",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.112",
+        "name": "LB16-GT81_GFV_LT",
+        "type": "generic",
+        "addr": "av.80",
+        "kind": "num",
+        "desc": "Larmfördröjning",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.113",
+        "name": "LB16-BL_LT",
+        "type": "generic",
+        "addr": "av.81",
+        "kind": "num",
+        "desc": "Larmfördröjning utlöst centralt brandlarm",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.114",
+        "name": "FS01-LT",
+        "type": "generic",
+        "addr": "av.82",
+        "kind": "num",
+        "desc": "Larmfördröjning utlöst automatsäkring",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.115",
+        "name": "LB16-ST22_LO_LT",
+        "type": "generic",
+        "addr": "av.83",
+        "kind": "num",
+        "desc": "Larmfördröjning späll öppnar ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.116",
+        "name": "LB16-ST22_LS_LT",
+        "type": "generic",
+        "addr": "av.84",
+        "kind": "num",
+        "desc": "Larmfördröjning spjäll stänger ej",
+        "unit": "min",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.117",
+        "name": "LB16-ST22_LO",
+        "type": "generic",
+        "addr": "bi.0",
+        "kind": "bool",
+        "desc": "Avluftsspjäll öppnar inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.118",
+        "name": "LB16-ST22_LS",
+        "type": "generic",
+        "addr": "bi.3",
+        "kind": "bool",
+        "desc": "Avluftsspjäll stänger inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.119",
+        "name": "LB16-GP12_TL",
+        "type": "generic",
+        "addr": "bi.6",
+        "kind": "bool",
+        "desc": "Avvikande frånluftstryck, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.120",
+        "name": "LB16-GT11_TL",
+        "type": "generic",
+        "addr": "bi.9",
+        "kind": "bool",
+        "desc": "Avvikande tilluftstemperatur, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.121",
+        "name": "LB16-GP11_TL",
+        "type": "generic",
+        "addr": "bi.12",
+        "kind": "bool",
+        "desc": "Avvikande tilluftstryck, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.122",
+        "name": "LB16-FF1_DS",
+        "type": "generic",
+        "addr": "bi.15",
+        "kind": "bool",
+        "desc": "Driftstopp frånluftsfläkt, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.123",
+        "name": "LB16-P1_DS",
+        "type": "generic",
+        "addr": "bi.18",
+        "kind": "bool",
+        "desc": "Driftstopp pump, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.124",
+        "name": "LB16-TF1_DS",
+        "type": "generic",
+        "addr": "bi.21",
+        "kind": "bool",
+        "desc": "Driftstopp tilluftsfläkt, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.125",
+        "name": "LB16-GT81_FSS",
+        "type": "generic",
+        "addr": "bi.24",
+        "kind": "bool",
+        "desc": "Frysskyddslarm värmebatteri, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.126",
+        "name": "LB16-GT81_FSV",
+        "type": "generic",
+        "addr": "bi.25",
+        "kind": "bool",
+        "desc": "Frysskyddslarm värmebatteri, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.127",
+        "name": "LB16-GT42_GF",
+        "type": "generic",
+        "addr": "bi.30",
+        "kind": "bool",
+        "desc": "Givarfel avluftsgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.128",
+        "name": "LB16-GF42_GF",
+        "type": "generic",
+        "addr": "bi.33",
+        "kind": "bool",
+        "desc": "Givarfel flödesgivare frånluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.129",
+        "name": "LB16-GF41_GF",
+        "type": "generic",
+        "addr": "bi.36",
+        "kind": "bool",
+        "desc": "Givarfel flödesgivare tilluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.130",
+        "name": "LB16-GT31_GF",
+        "type": "generic",
+        "addr": "bi.39",
+        "kind": "bool",
+        "desc": "Givarfel frånluftsgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.131",
+        "name": "LB16-GP11_GF",
+        "type": "generic",
+        "addr": "bi.42",
+        "kind": "bool",
+        "desc": "Givarfel tillluftstryckgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.132",
+        "name": "LB16-GP12_GF",
+        "type": "generic",
+        "addr": "bi.43",
+        "kind": "bool",
+        "desc": "Givarfel frånluftstryckgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.133",
+        "name": "LB16-GT81_GFS",
+        "type": "generic",
+        "addr": "bi.48",
+        "kind": "bool",
+        "desc": "Givarfel sommar frysskyddsgivare värmebatteri, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.134",
+        "name": "LB16-GT11_GF",
+        "type": "generic",
+        "addr": "bi.51",
+        "kind": "bool",
+        "desc": "Givarfel tilluftsgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.135",
+        "name": "LB16-GT41_GF",
+        "type": "generic",
+        "addr": "bi.54",
+        "kind": "bool",
+        "desc": "Givarfel uteluftsgivare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.136",
+        "name": "LB16-GT81_GFV",
+        "type": "generic",
+        "addr": "bi.57",
+        "kind": "bool",
+        "desc": "Givarfel vinter frysskyddsgivare värmebatteri, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.137",
+        "name": "LB16-FF1_HM",
+        "type": "generic",
+        "addr": "bi.60",
+        "kind": "bool",
+        "desc": "Handmanöver frånluftsfläkt, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.138",
+        "name": "LB16-P1_HM",
+        "type": "generic",
+        "addr": "bi.63",
+        "kind": "bool",
+        "desc": "Handmanöver pump, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.139",
+        "name": "LB16-TF1_HM",
+        "type": "generic",
+        "addr": "bi.66",
+        "kind": "bool",
+        "desc": "Handmanöver tilluftsfläkt, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.140",
+        "name": "PLC_FEL",
+        "type": "generic",
+        "addr": "bi.69",
+        "kind": "bool",
+        "desc": "Låg batterinivå PLC, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.141",
+        "name": "LB16-GT11_LTV",
+        "type": "generic",
+        "addr": "bi.70",
+        "kind": "bool",
+        "desc": "Låg temperaturvakt tilluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.142",
+        "name": "LB16-RVA_LL",
+        "type": "generic",
+        "addr": "bi.73",
+        "kind": "bool",
+        "desc": "Låg verkningsgrad återvinning, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.143",
+        "name": "LB16-GX72_L",
+        "type": "generic",
+        "addr": "bi.76",
+        "kind": "bool",
+        "desc": "Rökdetektering frånluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.144",
+        "name": "LB16-GX71_L",
+        "type": "generic",
+        "addr": "bi.79",
+        "kind": "bool",
+        "desc": "Rökdetektering tilluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.145",
+        "name": "LB16-GX72_SL",
+        "type": "generic",
+        "addr": "bi.82",
+        "kind": "bool",
+        "desc": "Servicelarm rökdetektor frånluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.146",
+        "name": "LB16-NODSTP_L",
+        "type": "generic",
+        "addr": "bi.83",
+        "kind": "bool",
+        "desc": "Aggregat stoppat via nödstopp, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.147",
+        "name": "LB16-GX71_SL",
+        "type": "generic",
+        "addr": "bi.88",
+        "kind": "bool",
+        "desc": "Servicelarm rökdetektor tilluft, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.148",
+        "name": "LB16-SO1_L",
+        "type": "generic",
+        "addr": "bi.91",
+        "kind": "bool",
+        "desc": "Serviceomkopplare i frånläge, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.149",
+        "name": "LB16-CFF1_SL",
+        "type": "generic",
+        "addr": "bi.94",
+        "kind": "bool",
+        "desc": "Summalarm frekvensomformare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.150",
+        "name": "LB16-CTF1_SL",
+        "type": "generic",
+        "addr": "bi.95",
+        "kind": "bool",
+        "desc": "Summalarm frekvensomformare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.151",
+        "name": "LB16-RVA_SL",
+        "type": "generic",
+        "addr": "bi.100",
+        "kind": "bool",
+        "desc": "Summalarm värmeväxlare, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.152",
+        "name": "LB16-ST21_LO",
+        "type": "generic",
+        "addr": "bi.103",
+        "kind": "bool",
+        "desc": "Uteluftsspjäll öppnar inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.153",
+        "name": "LB16-ST21_LS",
+        "type": "generic",
+        "addr": "bi.106",
+        "kind": "bool",
+        "desc": "Uteluftsspjäll stänger inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.154",
+        "name": "FS01",
+        "type": "generic",
+        "addr": "bi.109",
+        "kind": "bool",
+        "desc": "Utlöst automatsäkring, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.155",
+        "name": "LB16-ST610_ST613_LO",
+        "type": "generic",
+        "addr": "bi.110",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll öppnar inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.156",
+        "name": "LB16-ST610_ST613_LS",
+        "type": "generic",
+        "addr": "bi.111",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll stänger inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.157",
+        "name": "LB16-ST690_ST691_LO",
+        "type": "generic",
+        "addr": "bi.112",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll öppnar inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.158",
+        "name": "LB16-ST690_ST691_LS",
+        "type": "generic",
+        "addr": "bi.113",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll stänger inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.159",
+        "name": "LB16-ST630_LO",
+        "type": "generic",
+        "addr": "bi.114",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll öppnar inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.160",
+        "name": "LB16-ST630_LS",
+        "type": "generic",
+        "addr": "bi.115",
+        "kind": "bool",
+        "desc": "Brand/brandgasspjäll stänger inte, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.161",
+        "name": "LB16-BL",
+        "type": "generic",
+        "addr": "bi.116",
+        "kind": "bool",
+        "desc": "Utlöst centralt brandlarm, AS_A928 Hökarängsskolan",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.162",
+        "name": "LB16-FF1_D",
+        "type": "generic",
+        "addr": "bi.500",
+        "kind": "bool",
+        "desc": "Driftindikering frånluftsfläkt via GF42",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.163",
+        "name": "LB16-P1_D",
+        "type": "generic",
+        "addr": "bi.503",
+        "kind": "bool",
+        "desc": "Driftindikering pump",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.164",
+        "name": "LB16-TF1_D",
+        "type": "generic",
+        "addr": "bi.506",
+        "kind": "bool",
+        "desc": "Driftindikering tilluftsfläkt via GF41",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.165",
+        "name": "LB16-ST22_IO",
+        "type": "generic",
+        "addr": "bi.509",
+        "kind": "bool",
+        "desc": "Indikering öppet avluftsspjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.166",
+        "name": "LB16-ST22_IS",
+        "type": "generic",
+        "addr": "bi.510",
+        "kind": "bool",
+        "desc": "Indikering öppet avluftsspjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.167",
+        "name": "LB16-ST610_ST613_IO",
+        "type": "generic",
+        "addr": "bi.515",
+        "kind": "bool",
+        "desc": "Indikering öppet brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.168",
+        "name": "LB16-ST21_IO",
+        "type": "generic",
+        "addr": "bi.520",
+        "kind": "bool",
+        "desc": "Indikering öppet uteluftsspjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.169",
+        "name": "LB16-FF1_IH",
+        "type": "generic",
+        "addr": "bi.524",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.170",
+        "name": "LB16-P1_IH",
+        "type": "generic",
+        "addr": "bi.525",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.171",
+        "name": "LB16-ST21_IH",
+        "type": "generic",
+        "addr": "bi.527",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.172",
+        "name": "LB16-ST22_IH",
+        "type": "generic",
+        "addr": "bi.528",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.173",
+        "name": "LB16-ST610_ST613_IH",
+        "type": "generic",
+        "addr": "bi.534",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.174",
+        "name": "LB16-ST690_ST691_IH",
+        "type": "generic",
+        "addr": "bi.535",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.175",
+        "name": "LB16-NK_IT",
+        "type": "generic",
+        "addr": "bi.544",
+        "kind": "bool",
+        "desc": "Indikering Nattkyla till",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.176",
+        "name": "LB16-GX72_S",
+        "type": "generic",
+        "addr": "bi.553",
+        "kind": "bool",
+        "desc": "Indikering service frånluft",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.177",
+        "name": "LB16-GX71_S",
+        "type": "generic",
+        "addr": "bi.556",
+        "kind": "bool",
+        "desc": "Indikering service tilluft",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.178",
+        "name": "LB16-ST610_ST613_IS",
+        "type": "generic",
+        "addr": "bi.559",
+        "kind": "bool",
+        "desc": "Indikering stängt brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.179",
+        "name": "LB16-ST690_ST691_IS",
+        "type": "generic",
+        "addr": "bi.560",
+        "kind": "bool",
+        "desc": "Indikering stängt brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.180",
+        "name": "LB16-ST21_IS",
+        "type": "generic",
+        "addr": "bi.564",
+        "kind": "bool",
+        "desc": "Indikering stängt uteluftsspjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.181",
+        "name": "LB16-SO1",
+        "type": "generic",
+        "addr": "bi.567",
+        "kind": "bool",
+        "desc": "Serviceomkopplare",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.182",
+        "name": "LB16-RVA_KYLATERVINNING",
+        "type": "generic",
+        "addr": "bi.570",
+        "kind": "bool",
+        "desc": "Kylåtervinning aktiv",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.183",
+        "name": "LB16-ST630_IO",
+        "type": "generic",
+        "addr": "bi.571",
+        "kind": "bool",
+        "desc": "Indikering öppet brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.184",
+        "name": "LB16-ST630_IH",
+        "type": "generic",
+        "addr": "bi.572",
+        "kind": "bool",
+        "desc": "Indikering digital utgång i hand",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.185",
+        "name": "LB16-ST630_IS",
+        "type": "generic",
+        "addr": "bi.573",
+        "kind": "bool",
+        "desc": "Indikering stängt brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.186",
+        "name": "LB16-ST690_ST691_IO",
+        "type": "generic",
+        "addr": "bi.574",
+        "kind": "bool",
+        "desc": "Indikering öppet brand/brandgassjäll",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.187",
+        "name": "LB16-SN11_D",
+        "type": "generic",
+        "addr": "bi.575",
+        "kind": "bool",
+        "desc": "Indikering aktiverad timer",
+        "writable": false,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.188",
+        "name": "LB16-ST22",
+        "type": "generic",
+        "addr": "bo.0",
+        "kind": "bool",
+        "desc": "Manöver avluftsspjäll",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.189",
+        "name": "LB16-ST610_ST613",
+        "type": "generic",
+        "addr": "bo.3",
+        "kind": "bool",
+        "desc": "Manöver brand/brandgasspjäll",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.190",
+        "name": "LB16-ST690_ST691",
+        "type": "generic",
+        "addr": "bo.4",
+        "kind": "bool",
+        "desc": "Manöver brand/brandgasspjäll",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.191",
+        "name": "LB16-ST630",
+        "type": "generic",
+        "addr": "bo.5",
+        "kind": "bool",
+        "desc": "Manöver brand/brandgasspjäll",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.192",
+        "name": "LB16-FF1_M",
+        "type": "generic",
+        "addr": "bo.6",
+        "kind": "bool",
+        "desc": "Manöver frånluftsfläkt",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.193",
+        "name": "LB16-P1",
+        "type": "generic",
+        "addr": "bo.7",
+        "kind": "bool",
+        "desc": "Manöver pump",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.194",
+        "name": "LB16-TF1_M",
+        "type": "generic",
+        "addr": "bo.8",
+        "kind": "bool",
+        "desc": "Manöver tilluftsfläkt",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.195",
+        "name": "LB16-ST21",
+        "type": "generic",
+        "addr": "bo.9",
+        "kind": "bool",
+        "desc": "Manöver utespjäll",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.196",
+        "name": "LB16-ATERSTART",
+        "type": "generic",
+        "addr": "bv.0",
+        "kind": "bool",
+        "desc": "Återstart av aggregat från DHC",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.197",
+        "name": "LB16-SOMMAR",
+        "type": "generic",
+        "addr": "bv.3",
+        "kind": "bool",
+        "desc": "Sommardriftfall från SOL",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.198",
+        "name": "LB16-NODSTP",
+        "type": "generic",
+        "addr": "bv.6",
+        "kind": "bool",
+        "desc": "Stopp av aggregat",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.199",
+        "name": "LB16-MS",
+        "type": "generic",
+        "addr": "ev.1",
+        "kind": "enum",
+        "enum": "Auto,Från,Till",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      },
+      {
+        "id": "s.21.200",
+        "name": "LB16-P1_MS",
+        "type": "generic",
+        "addr": "ev.2",
+        "kind": "enum",
+        "enum": "Auto,Från,Till",
+        "writable": true,
+        "ontology": {
+          "brick": "Point",
+          "rec": "Point",
+          "haystack": "point"
+        }
+      }
+    ]
+  },
+  "values": {
+    "asset_id": "a.43",
+    "values": [
+      {
+        "id": "s.21.1",
+        "val": 36364.898,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.2",
+        "val": 0.614,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.3",
+        "val": 0.533,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.4",
+        "val": 1754,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.5",
+        "val": 1688,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.6",
+        "val": 424,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.7",
+        "val": 424,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.8",
+        "val": 1.992,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.9",
+        "val": 1.803,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.10",
+        "val": 1.27,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.11",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.12",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.13",
+        "val": 0.9,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.14",
+        "val": 18.1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.15",
+        "val": 158.1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.16",
+        "val": 98.4,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.17",
+        "val": 17.1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.18",
+        "val": 1.1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.19",
+        "val": 17.1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.20",
+        "val": 0.8,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.21",
+        "val": 6.3,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.22",
+        "val": 68.6,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.23",
+        "val": 250,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.24",
+        "val": 3100,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.25",
+        "val": 250,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.26",
+        "val": 3100,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.27",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.28",
+        "val": 52.8,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 52.8,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.29",
+        "val": 50.5,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 50.5,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.30",
+        "val": 100,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 100,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.31",
+        "val": 0,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 0,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.32",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.33",
+        "val": 157.6,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.34",
+        "val": 100,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.35",
+        "val": -15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.36",
+        "val": -10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.37",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.38",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.39",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.40",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.41",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.42",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.43",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.44",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.45",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.46",
+        "val": 0.2,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.47",
+        "val": 0.2,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.48",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.49",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.50",
+        "val": 18,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.51",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.52",
+        "val": 120,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.53",
+        "val": 120,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.54",
+        "val": 60,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.55",
+        "val": 90,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.56",
+        "val": 50,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.57",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.58",
+        "val": -15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.59",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.60",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.61",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.62",
+        "val": 30,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.63",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.64",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.65",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.66",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.67",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.68",
+        "val": 15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.69",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.70",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.71",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.72",
+        "val": 30,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.73",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.74",
+        "val": 60,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.75",
+        "val": 30,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.76",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.77",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.78",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.79",
+        "val": 15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.80",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.81",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.82",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.83",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.84",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.85",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.86",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.87",
+        "val": 5,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.88",
+        "val": 120,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.89",
+        "val": 15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.90",
+        "val": 15,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.91",
+        "val": 20,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.92",
+        "val": 12,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.93",
+        "val": 120,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.94",
+        "val": 35,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.95",
+        "val": 300,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.96",
+        "val": 380,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.97",
+        "val": 60,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.98",
+        "val": 4,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.99",
+        "val": 13,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.100",
+        "val": 16,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.101",
+        "val": 8,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.102",
+        "val": 120,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.103",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.104",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.105",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.106",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.107",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.108",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.109",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.110",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.111",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.112",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.113",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.114",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.115",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.116",
+        "val": 10,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.117",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.118",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.119",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.120",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.121",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.122",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.123",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.124",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.125",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.126",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.127",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.128",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.129",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.130",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.131",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.132",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.133",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.134",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.135",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.136",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.137",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.138",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.139",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.140",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.141",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.142",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.143",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.144",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.145",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.146",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.147",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.148",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.149",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.150",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.151",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.152",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.153",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.154",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.155",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.156",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.157",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.158",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.159",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.160",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.161",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.162",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.163",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.164",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.165",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.166",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.167",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.168",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.169",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.170",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.171",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.172",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.173",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.174",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.175",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.176",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.177",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.178",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.179",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.180",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.181",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.182",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.183",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.184",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.185",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.186",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.187",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.188",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.189",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.190",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.191",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.192",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.193",
+        "val": 0,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 0,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.194",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.195",
+        "val": 1,
+        "status": "ok",
+        "effective_level": 10,
+        "levels": {
+          "10": 1,
+          "16": 0
+        }
+      },
+      {
+        "id": "s.21.196",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.197",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.198",
+        "val": 0,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.199",
+        "val": 1,
+        "status": "ok"
+      },
+      {
+        "id": "s.21.200",
+        "val": 1,
+        "status": "ok"
+      }
+    ]
+  }
+}
